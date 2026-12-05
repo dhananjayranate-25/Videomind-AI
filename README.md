@@ -1,73 +1,108 @@
 <div align="center">
 
-<!-- Animated Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,50:06b6d4,100:10b981&height=210&section=header&text=VideoMind%20AI&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Don%27t%20Watch%20the%20Entire%20Video.%20Learn%20Everything%20That%20Matters.&descAlignY=62&descSize=18" width="100%" alt="VideoMind AI Animated Banner" />
+<!-- Animated Wave Hero Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,50:06b6d4,100:10b981&height=230&section=header&text=VideoMind%20AI&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Watch%20Less.%20Understand%20Everything.%20(15-Hour%20Videos%20%E2%86%92%20Structured%20Notes)&descAlignY=62&descSize=17" width="100%" alt="VideoMind AI Animated Banner" />
 
-<!-- Animated Typing Tagline -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&multiline=false&width=820&lines=15-Hour+YouTube+Videos+%E2%86%92+Word-to-Word+Summaries+in+Seconds;English+%E2%86%94+Marathi+%E2%86%94+Hindi+%E2%86%94+Gujarati+%E2%86%94+Kannada+%E2%86%94+15%2B+Languages;Dual-LLM+Auto-Failover%3A+Gemini+3.1+%E2%86%94+OpenAI+GPT-4o-mini;One-Click+DOCX+%E2%80%A2+Unicode+PDF+%E2%80%A2+Code+ZIP+%E2%80%A2+RAG+AI+Chat" alt="Typing SVG" />
+<!-- Animated Typing Headline -->
+<a href="https://github.com/dhananjayranate-25/Videomind-AI">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=850&color=38BDF8&center=true&vCenter=true&multiline=false&width=840&lines=%F0%9F%9A%80+15-Hour+YouTube+Videos+%E2%86%92+Word-to-Word+Summaries+in+Seconds;%F0%9F%8C%90+English+%E2%86%94+Marathi+%E2%86%94+Hindi+%E2%86%94+Gujarati+%E2%86%94+Kannada+%E2%86%94+15%2B+Languages;%E2%9A%A1+Dual-LLM+Auto-Failover%3A+Gemini+3.1+%E2%86%94+OpenAI+GPT-4o-mini;%F0%9F%93%84+4-Line+Paragraph+UI+%E2%80%A2+Unicode+PDF+%E2%80%A2+DOCX+%E2%80%A2+Code+ZIP+%E2%80%A2+RAG+Chat" alt="Animated Typing Tagline" />
 </a>
 
+<br/><br/>
+
+<!-- Tech Stack & Repo Badges -->
+[![Next.js](https://img.shields.io/badge/Next.js_15-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript_5.7-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![Python](https://img.shields.io/badge/Python_3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Gemini](https://img.shields.io/badge/Gemini_3.1-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)](https://ai.google.dev/)
+[![OpenAI](https://img.shields.io/badge/OpenAI_GPT--4o--mini-412991?style=for-the-badge&logo=openai&logoColor=white)](https://platform.openai.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge)](https://opensource.org/licenses/MIT)
+
 <br/>
 
-<!-- Badges -->
-![Next.js](https://img.shields.io/badge/Next.js_15-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript_5.7-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Python](https://img.shields.io/badge/Python_3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_3.1-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI_GPT--4o--mini-412991?style=for-the-badge&logo=openai&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge)
+[Overview](#-project-overview) • [Highlights](#-standout-highlights) • [Features](#-complete-feature-matrix) • [Workflow](#-end-to-end-workflow) • [Architecture](#-system-architecture) • [Setup](#-installation--setup) • [Dependencies](#-dependencies) • [Author](#-author--license)
 
-<br/>
+</div>
 
-[Overview](#-project-overview) • [Features](#-key-features) • [Workflow](#-how-it-works-workflow) • [Tech Stack](#-tech-stack) • [Architecture](#-system-architecture) • [Setup](#-installation--setup) • [Dependencies](#-dependencies) • [Author](#-author--license)
+<!-- Animated Section Divider -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4f46e5,50:06b6d4,100:10b981&height=3" width="100%" alt="divider" />
 
+## 📖 Project Overview
+
+**VideoMind AI** is a full-stack SaaS platform engineered to transform **short tutorials or 15-hour YouTube courses** into structured, multilingual study guides, code repositories, and interactive Q&A — **without watching the entire video**.
+
+Even if an original video is in **English, Hindi, or Marathi**, VideoMind AI ingests the full timeline via chunked processing, detects chapters, extracts code & visual slides, formats summaries into crisp **~4-line paragraphs**, translates everything into your preferred language (preserving technical terms like `AI`, `DSA`, `RAG`, `API`), and exports ready-to-read **DOCX & Unicode PDF** documents in seconds.
+
+<!-- Animated Live Pipeline Preview -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2600&pause=1200&color=10B981&background=0F172A&center=true&vCenter=true&width=780&height=46&lines=%24+videomind+analyze+%22https%3A%2F%2Fyoutu.be%2F15hr-python-course%22+--lang+mr;%E2%9C%94+10%2C317+Captions+%E2%80%A2+183+Chapters+%E2%80%A2+100%25+Coverage+%E2%80%A2+Ready+in+22.3s!+%F0%9F%8E%89" alt="Animated Pipeline Preview" />
 </div>
 
 ---
 
-## 📖 Project Overview
+## 🌟 Standout Highlights
 
-**VideoMind AI** is a full-stack SaaS platform built to turn **short lectures or 15-hour YouTube courses** into structured, readable, multilingual study material — **without watching the entire video**.
-
-Whether a video is in **English, Hindi, or Marathi**, VideoMind AI ingests the full timeline using chunked processing, extracts transcripts, chapters, code blocks, and visual slides, translates everything into your chosen language (while preserving technical terms like `AI`, `DSA`, `RAG`, `API`), and lets you **chat with the video** or **export ready-to-read DOCX & Unicode PDF documents** formatted in clean ~4-line paragraphs.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎬 15-Hour Video Scale</h3>
+      <p>Handles 10-minute clips to <b>15+ hour courses</b> without crashing using configurable <code>Chunk Size</code> & <code>Frame Interval</code> controls and checkpointed background workers.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📖 4-Line Paragraph Readability</h3>
+      <p>No giant walls of text — every summary on the website, DOCX, and PDF is cleanly split into <b>~4-line paragraphs</b> with balanced spacing.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 15+ Languages & Unicode PDF</h3>
+      <p>Convert summaries & notes into <b>Marathi, Hindi, Gujarati, Kannada, Tamil, Telugu, Bengali, English</b> & more with HarfBuzz-shaped <code>Nirmala.ttc</code> PDF rendering.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ Dual-LLM Auto-Failover</h3>
+      <p>Switch between <b>Gemini First → OpenAI</b> or <b>OpenAI First → Gemini</b> in <code>/admin</code>, run a <b>1-click Live API Test</b>, and monitor daily token quotas.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## ✨ Key Features
+## ✨ Complete Feature Matrix
 
-| Category | Capabilities |
+| Module | Capabilities |
 | :--- | :--- |
-| 🎬 **Long-Duration Video Engine** | Processes short clips up to **15+ hour courses** (`Chunk Size` & `Frame Interval` controls) with checkpointed background jobs and live progress ETA. |
-| 🧠 **8-Mode AI Understanding** | Generates **Quick Summary**, **Detailed Summary**, **Start-to-End Chronological Summary**, **Chapter-wise Notes**, **Topic Grouping**, **Study Notes**, **Important Points**, and **Interview Q&A**. |
-| 📖 **Clean 4-Line Paragraph Formatting** | Long walls of text are automatically split every ~4 lines across the website UI, DOCX, and PDF exports for effortless reading. |
-| 🌐 **True Multilingual Conversion** | Switch output language anytime (**Marathi, Hindi, English, Gujarati, Kannada, Tamil, Telugu, Bengali, French, Spanish, Japanese**, etc.) with parallel chunked translation and local DB + browser caching. |
-| 🤖 **Dual-LLM Auto-Failover & Admin** | Configure **Gemini First → Auto-shift OpenAI** or **OpenAI First → Auto-shift Gemini** in `/admin`, run a **1-click Live API Health Test**, and monitor daily tokens, requests, and remaining quota. |
-| 💬 **RAG AI Video Chatbot** | Ask any question in any language (`Ask AI Chat`) and receive grounded answers with **clickable video timestamps** that jump directly to that moment in the player. |
-| 💻 **Code & Visual Extraction** | Extracts IDE programming code (with line-by-line explanations) plus PPT slides, diagrams, flowcharts, and charts from video frames. |
-| 📄 **Instant Exports** | One-click **Summary DOCX**, **Complete DOCX**, **Unicode Indic PDF** (`Nirmala.ttc` + HarfBuzz shaping), **Full Transcript (`.txt`)**, **Code Bundle (`.zip`)**, and **Markdown (`.md`)** notes. |
+| 🧠 **8-Mode AI Understanding** | **Quick Summary**, **Detailed Summary**, **Start-to-End Chronological Summary**, **Chapter-wise Notes**, **Topic Grouping**, **Study Notes**, **Important Points**, and **Interview Q&A**. |
+| 💬 **RAG AI Video Chatbot** | Ask questions in any language (`Ask AI Chat`) and get grounded answers with **clickable video timestamps** that jump directly to the exact moment. |
+| 💻 **Code & Visual Extraction** | Detects IDE code blocks (with line-by-line explanations) plus PPT slides, diagrams, flowcharts, and charts from video frames. |
+| 📄 **One-Click Exports** | **Summary DOCX**, **Complete DOCX**, **Summary PDF**, **Complete PDF**, **Full Transcript (`.txt`)**, **Code Bundle (`.zip`)**, and **Markdown (`.md`)** notes. |
+| ⚡ **0ms Instant Workspace** | Keep-mounted 12-tab UI + `localStorage` & SQLite WAL caching so reopening videos and switching tabs is instantaneous. |
+| 🛡 **Admin Quota & Health** | Live daily requests, input/output tokens, error tracking, adjustable quota limits, model switcher, and **Test Both APIs** ping tool. |
 
 ---
 
-## 🔄 How It Works (Workflow)
+## 🔄 End-to-End Workflow
 
 ```mermaid
-flowchart LR
-    A["1. Paste YouTube URL or Upload Video"] --> B["2. Choose Target Language, Chunk Size & Frame Interval"]
-    B --> C["3. Section 1: Chunked Ingestion & Captions"]
-    C --> D["4. Section 2: Chapters, 8 Summaries & Teaching Style"]
-    D --> E["5. Read 4-Line Paragraph Summaries on Web"]
-    D --> F["6. Ask Questions in AI Chat (Timestamped Answers)"]
-    D --> G["7. Download Multilingual DOCX / Unicode PDF / ZIP / MD"]
-```
+sequenceDiagram
+    actor User
+    participant UI as Next.js 15 UI (localhost:3000)
+    participant API as FastAPI Backend (127.0.0.1:8000)
+    participant AI as Gemini 3.1 ↔ OpenAI Failover
+    participant Out as DOCX / Unicode PDF / RAG Chat
 
-1. **Submit Video**: Paste a YouTube link (or upload an authorized video) on `/` or `/analyzer` and pick your **Target Language**, **Chunk Size (sec)**, and **Frame Interval (sec)**.
-2. **Automated Processing**: Section 1 extracts captions/audio segments & visual frames; Section 2 builds chapters, 8 summary modes, and instructor teaching reconstruction.
-3. **Instant Reading & Language Switching**: Open the video workspace (`/videos/[id]`), switch `Summary Language` anytime, and browse 12 instant-switch tabs (`Overview`, `Quick Summary`, `Detailed Summary`, `Complete Summary`, `Full Transcript`, `Chapter-wise Notes`, `Instructor Teaching Style`, `Code Extraction`, `Image Gallery`, `Image Explanations`, `AI Chat`, `Download Documents`).
-4. **Export & Share**: Click **`Summary DOCX`**, **`Summary PDF`**, or use **`Download Documents`** for custom sections, full transcripts, code ZIPs, and personal saved notes.
+    User->>UI: Paste YouTube URL + Pick Language & Chunk Size
+    UI->>API: POST /api/v1/videos/youtube
+    API->>API: Section 1: Chunked Captions / Audio / Frames
+    API->>AI: Section 2: Chapters + 8 Summaries + Parallel Translation
+    AI-->>API: Structured Multilingual JSON (Auto-Failover Protected)
+    API-->>UI: 100% Complete (Saved in DB + localStorage)
+    User->>UI: Read 4-Line Paragraphs / Switch Language / Ask AI Chat
+    User->>Out: Click Summary PDF / Summary DOCX / Complete Bundle
+    Out-->>User: Instant Unicode Document Download
+```
 
 ---
 
@@ -76,31 +111,31 @@ flowchart LR
 | Layer | Technologies |
 | :--- | :--- |
 | **Frontend** | Next.js 15 (App Router), React 19, TypeScript 5.7, Tailwind CSS, Lucide Icons |
-| **Backend** | FastAPI, Python 3.11+, SQLAlchemy 2.0, Alembic, Pydantic v2, Uvicorn |
+| **Backend** | FastAPI, Python 3.11+, SQLAlchemy 2.0, Alembic, Pydantic v2, Uvicorn (Multi-Worker) |
 | **AI & Translation** | Google Gemini (`gemini-3.1-flash-lite`), OpenAI (`gpt-4o-mini` / `gpt-4o`), Dual-LLM Auto-Failover, Parallel Chunk Translator, RAG Vector Search (`pgvector`) |
 | **Media & OCR** | `ffmpeg` (`imageio-ffmpeg`), `youtube-transcript-api`, `pytesseract`, `Pillow` |
-| **Document Generation** | `python-docx` (DOCX), `fpdf2` + `uharfbuzz` (Unicode Indic/Devanagari PDF via `Nirmala.ttc`) |
-| **Queue & Storage** | Celery + Redis (with automatic `local_background_worker` fallback), SQLite (WAL mode) / PostgreSQL, Local / S3-MinIO Storage |
+| **Document Engines** | `python-docx` (DOCX), `fpdf2` + `uharfbuzz` (Unicode Devanagari/Indic PDF via `Nirmala.ttc`) |
+| **Queue & Storage** | Celery + Redis (with automatic `local_background_worker` fallback), SQLite (WAL mode) / PostgreSQL, Local / S3-MinIO |
 
 ---
 
-## 🏗 System Architecture & Folder Structure
+## 🏗 System Architecture
 
 ```mermaid
 flowchart TB
-    FE["Next.js 15 Frontend<br/>localhost:3000"] -->|"REST + JWT Bearer / Query Token"| API["FastAPI Backend<br/>127.0.0.1:8000"]
+    FE["Next.js 15 Production UI<br/>localhost:3000"] -->|"REST + JWT Bearer / Query Token"| API["FastAPI 2-Worker Server<br/>127.0.0.1:8000"]
     API --> AUTH["Auth & Preferences"]
     API --> VID["Video Ingestion & Jobs<br/>Celery / Local Worker"]
-    API --> AI["AI Pipeline & Translator<br/>Gemini ↔ OpenAI Failover"]
-    API --> RAG["RAG Chatbot & Notes"]
+    API --> AI["AI Pipeline & Parallel Translator<br/>Gemini ↔ OpenAI Auto-Failover"]
+    API --> RAG["RAG Chatbot & Saved Notes"]
     API --> EXP["DOCX / Unicode PDF / ZIP / MD"]
-    API --> ADM["Admin Quota & Live API Health"]
+    API --> ADM["Admin Quota, Routing & Live Health Test"]
     AI --> DB[("SQLite WAL / PostgreSQL")]
     VID --> ST[("Local / S3 Storage")]
 ```
 
 <details>
-<summary><b>📁 Click to expand complete folder structure</b></summary>
+<summary><b>📁 Click to expand full folder structure</b></summary>
 
 ```text
 VIDEO MIND AI/
@@ -174,16 +209,14 @@ VIDEO MIND AI/
 * **FFmpeg** (auto-resolved from `PATH` or bundled via `imageio-ffmpeg`)
 * **Gemini API Key** (and optionally **OpenAI API Key** for dual-LLM auto-failover)
 
-### 1. Clone the Repository
+### 1. Clone & Configure Environment
 
 ```bash
 git clone https://github.com/dhananjayranate-25/Videomind-AI.git
 cd Videomind-AI
 ```
 
-### 2. Configure Environment Variables
-
-Copy `.env.example` to `.env` and `backend/.env`, then add your API keys:
+Create `.env` and `backend/.env` from `.env.example`:
 
 ```env
 GEMINI_API_KEY=your_gemini_api_key_here
@@ -191,7 +224,7 @@ OPENAI_API_KEY=your_openai_api_key_here   # Optional: primary or auto-failover
 JWT_SECRET_KEY=change-this-to-a-secure-secret
 ```
 
-### 3. Start the Backend (FastAPI)
+### 2. Run Backend (FastAPI)
 
 ```powershell
 cd backend
@@ -201,9 +234,9 @@ pip install -r requirements.txt
 uvicorn app.main:app --port 8000 --workers 2
 ```
 
-Backend API & Swagger Docs: **[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)**
+Swagger API Docs: **[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)**
 
-### 4. Start the Frontend (Next.js 15 Production Mode)
+### 3. Run Frontend (Next.js 15 Production Mode)
 
 ```powershell
 cd frontend
@@ -257,8 +290,6 @@ docker compose up --build
 
 </details>
 
----
-
 <details>
 <summary><b>🔌 Key API Endpoints & 🧪 Automated Tests</b></summary>
 
@@ -281,10 +312,18 @@ cd backend
 
 ## 👤 Author & 📄 License
 
-* **Author**: **Dhananjay Ranate** ([@dhananjayranate-25](https://github.com/dhananjayranate-25))
-* **Repository**: [github.com/dhananjayranate-25/Videomind-AI](https://github.com/dhananjayranate-25/Videomind-AI)
-* **License**: Distributed under the **MIT License**. Free to use, modify, and build upon with attribution.
-
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:06b6d4,100:4f46e5&height=100&section=footer" width="100%" alt="Footer Wave" />
+
+**Built with ❤️ by [Dhananjay Ranate (@dhananjayranate-25)](https://github.com/dhananjayranate-25)**
+
+[![GitHub Profile](https://img.shields.io/badge/GitHub-dhananjayranate--25-181717?style=for-the-badge&logo=github)](https://github.com/dhananjayranate-25)
+[![Repository](https://img.shields.io/badge/Repo-Videomind--AI-4f46e5?style=for-the-badge&logo=github)](https://github.com/dhananjayranate-25/Videomind-AI)
+[![MIT License](https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge)](https://opensource.org/licenses/MIT)
+
+*Distributed under the **MIT License** — free to use, modify, and build upon with attribution.*
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:06b6d4,100:4f46e5&height=115&section=footer&animation=twinkling" width="100%" alt="Footer Wave" />
+
 </div>
